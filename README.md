@@ -19,4 +19,3 @@ A simple script to download, configure, and run a Minecraft server via a PowerSh
 ## Notes
 - **Server Files**: Stored in `$HOME\Downloads\Forge` install forge server on the same directory.
 - **RAM**: The script was set as default at 10Gb.
-- **Port**: 65456
