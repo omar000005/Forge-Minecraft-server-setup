@@ -16,3 +16,6 @@ A simple script to download, configure, and run a Minecraft server via a Text Us
 ### Prerequisites
 - A Powershell terminal.
 - Internet access to download the server JAR.
+## Notes
+- **Server Files**: Stored in `$HOME\Downloads\Forge` install forge server on the same directory.
+- **RAM**: The script was set as default at 10Gb.
