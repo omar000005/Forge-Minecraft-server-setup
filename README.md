@@ -1,7 +1,7 @@
 # Forge-Minecraft-server-setup
 Only downloads forge installer, and configure some parameter from server properties as well as the startup parameters
 # Server-Installer
-A simple script to download, configure, and run a Minecraft server via a Text User Interface (TUI).
+A simple script to download, configure, and run a Minecraft server via a PowerShell.
 
 **Note**: This is not an officially supported or licensed application of Mojang. You must agree to the Minecraft End User License Agreement (EULA) to use this tool.
 
