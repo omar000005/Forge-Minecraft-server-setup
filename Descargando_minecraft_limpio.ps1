@@ -58,12 +58,10 @@ Add-Content -Path user_jvm_args.txt -Value "`n-Xms20G -Xmx20G -XX:+UseG1GC -XX:+
 (Get-Content server.properties).Replace('simulation-distance=10', 'simulation-distance=5') | Set-Content server.properties
 #(Get-Content server.properties).Replace('log-ips=true', 'log-ips=false') | Set-Content server.properties
 (Get-Content server.properties).Replace('player-idle-timeout=0', 'player-idle-timeout=3') | Set-Content server.properties
-(Get-Content server.properties).Replace('server-port=25565', 'server-port=65456') | Set-Content server.properties
-(Get-Content server.properties).Replace('query.port=25565', 'query.port=65456') | Set-Content server.properties
-(Get-Content server.properties).Replace('rcon.port=25575', 'rcon.port=65456') | Set-Content server.properties
 Add-Content -Path server.properties -Value "`nallow-nether=true`npvp=true`nspawn-monsters=true`nenable-command-block=false"
 
 $version=[regex]::Match($archivo, 'forge-(.*?)-shim\.jar').Groups[1].Value
 Add-Content -Path "$direccion_nueva\Forge\libraries\net\minecraftforge\forge\$version\win_args.txt" -Value "nogui"
 Start-Process -FilePath run.bat
 Write-Host $version
+
